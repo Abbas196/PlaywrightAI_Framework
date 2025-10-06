@@ -1,0 +1,14 @@
+{
+  "password field": {
+    "selector": "[data-test=\"password\"]",
+    "lastUpdated": "2025-09-28T22:14:46.875Z"
+  },
+  "login button": {
+    "selector": "[data-test=\"login-button\"]",
+    "lastUpdated": "2025-09-28T22:40:37.857Z"
+  },
+  "Inventory item list": {
+    "selector": "[data-test=\"cart-list\"]",
+    "lastUpdated": "2025-10-03T06:26:17.084Z"
+  }
+}
